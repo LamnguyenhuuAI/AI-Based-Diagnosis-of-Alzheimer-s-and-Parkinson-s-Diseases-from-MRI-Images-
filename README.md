@@ -1,0 +1,1 @@
+# AI-Based-Diagnosis-of-Alzheimer-s-and-Parkinson-s-Diseases-from-MRI-Images-
